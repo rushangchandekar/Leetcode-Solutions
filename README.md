@@ -52,6 +52,7 @@ Feel free to open issues or contribute by submitting pull requests! Any feedback
 | [0560-subarray-sum-equals-k](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1480-running-sum-of-1d-array](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/1732-find-the-highest-altitude) |
@@ -151,6 +152,7 @@ Feel free to open issues or contribute by submitting pull requests! Any feedback
 | [0210-course-schedule-ii](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0733-flood-fill](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0994-rotting-oranges](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
@@ -248,6 +250,7 @@ Feel free to open issues or contribute by submitting pull requests! Any feedback
 | [0074-search-a-2d-matrix](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/rushangchandekar/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Backtracking
 |  |
